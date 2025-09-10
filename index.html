@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameTrade - Venda e Troca de Contas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1 class="logo">GameTrade</h1>
+            <nav>
+                <ul>
+                    <li><a href="#">Início</a></li>
+                    <li><a href="#">Vender</a></li>
+                    <li><a href="#">Categorias</a></li>
+                    <li><a href="#" class="login-btn">Entrar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h2>O Melhor Lugar para Comprar e Vender Contas</h2>
+                <p>Segurança e agilidade para seus negócios no mundo dos games.</p>
+                <div class="search-bar">
+                    <input type="text" id="searchInput" placeholder="Buscar por jogo ou conta...">
+                    <button><i class="fa-solid fa-magnifying-glass"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-listing">
+            <div class="container">
+                <div class="product-card legendary">
+                    <img src="images/renegade.jpg" alt="Conta de Fortnite Lendária">
+                    <div class="legendary-tag">
+                        <i class="fa-solid fa-star"></i> LENDÁRIO
+                    </div>
+                    <div class="card-content">
+                        <h3>OFERTA ÚNICA: Conta de Fortnite (Season 1)</h3>
+                        <p class="price">R$ 750,00 <del>R$ 850,00</del></p>
+                        <p class="featured-description">Uma relíquia para colecionadores! Conta original da primeira temporada com itens que nunca mais estarão disponíveis. Esta oferta termina em:</p>
+                        
+                        <div class="countdown-timer" id="countdown">
+                            <div class="time-block">
+                                <span id="days">00</span>
+                                <small>Dias</small>
+                            </div>
+                            <div class="time-block">
+                                <span id="hours">00</span>
+                                <small>Horas</small>
+                            </div>
+                            <div class="time-block">
+                                <span id="minutes">00</span>
+                                <small>Minutos</small>
+                            </div>
+                            <div class="time-block">
+                                <span id="seconds">00</span>
+                                <small>Segundos</small>
+                            </div>
+                        </div>
+
+                        <button class="buy-button legendary-button">Garantir a Minha!</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="listings">
+            <div class="container">
+                <h2>Anúncios em Destaque</h2>
+                <div class="product-grid" id="productGrid">
+                    
+                    <div class="product-card" data-title="Conta de Valorant com Skins Raras">
+                        <img src="https://via.placeholder.com/300x200.png?text=Valorant" alt="Conta de Valorant">
+                        <div class="card-content">
+                            <h3>Conta de Valorant com Skins Raras</h3>
+                            <p class="game-tag">Valorant</p>
+                            <p class="price">R$ 250,00</p>
+                            <div class="seller-info">
+                                <i class="fa-solid fa-user"></i>
+                                <span>Vendedor_Pro</span>
+                            </div>
+                            <button class="buy-button">Ver Detalhes</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-title="Conta Steam com 150+ Jogos">
+                        <img src="https://via.placeholder.com/300x200.png?text=Steam" alt="Conta Steam">
+                        <div class="card-content">
+                            <h3>Conta Steam com 150+ Jogos</h3>
+                            <p class="game-tag">Steam</p>
+                            <p class="price">R$ 500,00</p>
+                            <div class="seller-info">
+                                <i class="fa-solid fa-user"></i>
+                                <span>ColecionadorGamer</span>
+                            </div>
+                            <button class="buy-button">Ver Detalhes</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-title="Conta de Fortnite (Season 1)">
+                        <img src="https://via.placeholder.com/300x200.png?text=Fortnite" alt="Conta de Fortnite">
+                        <div class="card-content">
+                            <h3>Conta de Fortnite (Season 1)</h3>
+                            <p class="game-tag">Fortnite</p>
+                            <p class="price">R$ 850,00</p>
+                            <div class="seller-info">
+                                <i class="fa-solid fa-user"></i>
+                                <span>PlayerRaiz</span>
+                            </div>
+                            <button class="buy-button">Ver Detalhes</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card" data-title="Conta League of Legends Full Champs">
+                        <img src="https://via.placeholder.com/300x200.png?text=LoL" alt="Conta League of Legends">
+                        <div class="card-content">
+                            <h3>Conta League of Legends Full Champs</h3>
+                            <p class="game-tag">League of Legends</p>
+                            <p class="price">R$ 180,00</p>
+                            <div class="seller-info">
+                                <i class="fa-solid fa-user"></i>
+                                <span>invocador_mestre</span>
+                            </div>
+                            <button class="buy-button">Ver Detalhes</button>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4 class="logo">GameTrade</h4>
+                    <p>A plataforma mais segura e confiável para comprar e vender contas de jogos. Negocie com tranquilidade e encontre as melhores oportunidades.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Navegação</h4>
+                    <ul>
+                        <li><a href="#">Anúncios</a></li>
+                        <li><a href="#">Como Vender</a></li>
+                        <li><a href="#">Categorias de Jogos</a></li>
+                        <li><a href="#">Minha Conta</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Suporte</h4>
+                    <ul>
+                        <li><a href="#">FAQ - Dúvidas</a></li>
+                        <li><a href="#">Termos de Serviço</a></li>
+                        <li><a href="#">Política de Privacidade</a></li>
+                        <li><a href="#">Fale Conosco</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Siga-nos</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Discord"><i class="fab fa-discord"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 GameTrade. Todos os direitos reservados. Feito com <i class="fa-solid fa-heart" style="color: var(--accent-color);"></i> para a comunidade gamer.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="productModal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <img id="modalImage" src="" alt="Imagem do Produto" class="modal-product-image">
+            <h2 id="modalTitle">Título do Produto</h2>
+            <p id="modalPrice" class="price">R$ 0,00</p>
+            <div id="modalDescription">
+                <h4>Descrição Detalhada:</h4>
+                <p>Aqui entra a descrição completa da conta, incluindo detalhes sobre skins, nível, elo, personagens, jogos incluídos e qualquer outra informação relevante para o comprador.</p>
+            </div>
+            <div class="seller-info">
+                <i class="fa-solid fa-user"></i>
+                <span id="modalSeller">Nome do Vendedor</span>
+            </div>
+            <button class="buy-button">Tenho Interesse!</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
